@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Env / secrets
+.env
+
+# Model weights & caches
+models/*
+!models/.gitkeep
+
+# Test fixtures (downloaded real data)
+tests/fixtures/

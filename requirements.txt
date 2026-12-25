@@ -1,0 +1,28 @@
+# ── Web framework ──────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# ── Configuration ──────────────────────────────────────────────────────────────
+pydantic-settings==2.2.1
+python-dotenv==1.0.1
+
+# ── HTTP / imaging ─────────────────────────────────────────────────────────────
+httpx==0.27.0
+Pillow>=10.3.0
+numpy>=1.26.4
+
+# ── Logging ────────────────────────────────────────────────────────────────────
+python-json-logger==2.0.7
+
+# ── Capability engines (native / heavy — intended for Linux/WSL) ───────────────
+pyzbar>=0.1.9              # barcode / QR (system: libzbar0)
+faster-whisper>=1.0.3     # STT (system: ffmpeg)
+piper-tts>=1.2.0          # TTS
+docling>=2.0.0            # document parsing
+insightface>=0.7.3        # face recognition
+onnxruntime>=1.17.0
+
+# ── Testing ────────────────────────────────────────────────────────────────────
+pytest==8.2.0
+pytest-asyncio==0.23.6
+qrcode>=7.4               # test-only: generate QR images
